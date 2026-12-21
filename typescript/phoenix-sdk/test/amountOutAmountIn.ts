@@ -8,14 +8,14 @@ import {
 
 const mockLadder: UiLadder = {
   bids: [
-    [20, 10],
-    [15, 5],
-    [10, 2],
+    { price: 20, quantity: 10 },
+    { price: 15, quantity: 5 },
+    { price: 10, quantity: 2 },
   ],
   asks: [
-    [25, 10],
-    [30, 5],
-    [35, 2],
+    { price: 25, quantity: 10 },
+    { price: 30, quantity: 5 },
+    { price: 35, quantity: 2 },
   ],
 };
 
