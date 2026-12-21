@@ -13,7 +13,8 @@ export async function getCreateTokenAccountInstructions(
 ): Promise<TransactionInstruction[]> {
   const associatedTokenAccountAddress = await getAssociatedTokenAddress(
     tokenMintAddress,
-    trader
+    trader,
+    true
   );
 
   const ata = await connection.getAccountInfo(

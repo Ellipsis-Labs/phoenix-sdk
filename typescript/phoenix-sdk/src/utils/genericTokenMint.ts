@@ -51,7 +51,8 @@ export function getAirdropSplInstruction(
 ): web3.TransactionInstruction {
   const tokenAccount = splToken.getAssociatedTokenAddressSync(
     mint,
-    destination
+    destination,
+    true
   );
 
   const accounts: AirdropSplInstructionAccounts = {
